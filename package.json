@@ -252,7 +252,7 @@
     "semver": "^7.8.5",
     "smol-toml": "^1.7.1",
     "spdx-expression-parse": "^5.0.0",
-    "tar": "^7.5.0",
+    "tar": "^8.0.2",
     "tsdown": "^0.22.2",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",
